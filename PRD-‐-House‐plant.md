@@ -1,5 +1,3 @@
-# House-plant
-
 An app that stores meta data about the House-hold’s plants and provides daily/weekly/monthly to-do lists comprised of watering, fertilizing, pruning, and repotting tasks.
 
 Team: The House-hold  
